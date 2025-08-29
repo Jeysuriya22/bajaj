@@ -1,0 +1,8 @@
+app:
+  candidate:
+    name: "Jeysuriya"
+    regNo: "REG22BCE1742"
+    email: "jeysuriyajeysuriya@gmail.com"
+
+  submit-enabled: false
+  auth-bearer-prefix: false
